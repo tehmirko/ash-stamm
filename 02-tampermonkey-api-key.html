@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASH – Anleitung 2: Tampermonkey &amp; API-Key</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="inner">
+  <a href="index.html"><img src="logo.png" alt="ASH Logo"></a>
+  <div>
+    <div class="kicker">Anleitung 2 von 3</div>
+    <h1>Implantat: Tampermonkey &amp; API-Key</h1>
+    <div class="sub">Kleiner Eingriff, große Wirkung. Örtliche Betäubung nicht nötig.</div>
+  </div>
+</div></header>
+
+<main>
+<p class="lead">Mit dem <strong>DB-Info-Userscript</strong> zeigt dir Die Stämme direkt im Spiel, was TW Forge über ein Dorf weiß – z.&nbsp;B. ob ein eingehender Angriff wahrscheinlich ein Fake ist. Dafür brauchst du zwei Dinge: <strong>Tampermonkey</strong> (ein Browser-Add-on) und deinen <strong>API-Key</strong>.</p>
+
+<div class="box tip"><span class="label">Beruhigungsmittel</span>Das DB-Info-Script ist laut TW Forge in der deutschen Version von Die Stämme <strong>erlaubt</strong>.</div>
+
+<div class="box note">
+  <span class="label">Vorher erledigt?</span>
+  Du brauchst ein TW-Forge-Konto mit verknüpfter Welt 263. Falls nicht: zuerst <a href="01-tw-forge-registrierung.html">Anleitung 1</a>.
+</div>
+
+<h2>Teil A – Tampermonkey installieren</h2>
+<ol class="steps">
+  <li>Öffne <a href="https://www.tampermonkey.net/" target="_blank" rel="noopener">tampermonkey.net</a>. Die Seite erkennt deinen Browser automatisch.</li>
+  <li>Klicke auf den Download-Button für deinen Browser. Du landest im Add-on-Store (Chrome Web Store, Edge Add-ons oder Firefox Add-ons).</li>
+  <li>Klicke dort auf <span class="btn">Hinzufügen</span> bzw. <span class="btn">Zu Chrome hinzufügen</span> und bestätige mit <span class="btn">Erweiterung hinzufügen</span>.</li>
+  <li>Hol dir das Symbol in die Leiste: Klicke oben rechts auf das <strong>Puzzle-Symbol</strong> (Erweiterungen) und dann bei Tampermonkey auf die <strong>Stecknadel</strong>. Jetzt siehst du das schwarze Tampermonkey-Symbol dauerhaft.</li>
+</ol>
+
+<h3>Nur bei Chrome, Edge und Brave: Scripts erlauben</h3>
+<p>Diese Browser blockieren Userscripts, bis du es erlaubst. Ohne diesen Schritt passiert später einfach gar nichts.</p>
+<ol class="steps">
+  <li>Tippe in die Adresszeile <code>chrome://extensions</code> (bei Edge: <code>edge://extensions</code>, bei Brave: <code>brave://extensions</code>) und drücke <kbd>Enter</kbd>.</li>
+  <li>Schalte oben rechts den <strong>Entwicklermodus</strong> ein (bei Edge links unten).</li>
+  <li>Klicke bei Tampermonkey auf <span class="btn">Details</span>. Steht dort ein Schalter <strong>„Nutzerscripts zulassen“</strong>, schalte ihn ebenfalls ein.</li>
+</ol>
+<div class="box tip"><span class="label">Firefox?</span>Glück gehabt – bei Firefox entfällt dieser Schritt.</div>
+
+<h2>Teil B – Das DB-Info-Script holen</h2>
+<ol class="steps">
+  <li>Öffne <a href="https://twforge.net" target="_blank" rel="noopener">twforge.net</a>, wähle <strong>de263</strong> und klicke links im Menü auf <span class="path">Userscript</span>.</li>
+  <li>Du siehst zwei Bereiche: <strong>API KEY</strong> und <strong>USERSCRIPT</strong>. Lass die Seite offen – wir brauchen beides.</li>
+  <li>Klicke beim Userscript auf das <strong>Kopieren-Symbol</strong> (zwei Blätter). Das ganze Script ist jetzt in der Zwischenablage.</li>
+</ol>
+
+<h2>Teil C – Script in Tampermonkey einfügen</h2>
+<ol class="steps">
+  <li>Klicke auf das <strong>Tampermonkey-Symbol</strong> in der Leiste → <span class="btn">Neues Script erstellen…</span></li>
+  <li>Es öffnet sich ein Editor mit etwas Beispieltext. Klicke hinein, drücke <kbd>Strg</kbd> + <kbd>A</kbd> (alles markieren) und dann <kbd>Entf</kbd>. Der Editor ist jetzt leer.</li>
+  <li>Füge das kopierte Script ein: <kbd>Strg</kbd> + <kbd>V</kbd>.</li>
+  <li>Speichern: <kbd>Strg</kbd> + <kbd>S</kbd> (oder <span class="path">Datei → Speichern</span>). Das Script heißt jetzt <strong>DB-Info</strong> und ist aktiv.</li>
+</ol>
+
+<h2>Teil D – API-Key holen und im Spiel eintragen</h2>
+<div class="box warn"><span class="label">Schweigepflicht</span>Dein API-Key ist wie ein Schlüssel zu deinem TW-Forge-Konto. <strong>Gib ihn niemandem</strong> – auch nicht der Führung, nicht im Forum, nicht im Discord.</div>
+<ol class="steps">
+  <li>Zurück auf der TW-Forge-Seite <span class="path">Userscript</span>: Klicke bei <strong>API KEY</strong> auf <span class="btn">Generieren</span> und kopiere den angezeigten Key (<kbd>Strg</kbd> + <kbd>C</kbd>).</li>
+  <li>Öffne Die Stämme Welt 263 und lade die Seite einmal neu (<kbd>F5</kbd>), damit das Script startet.</li>
+  <li>Gehe auf <span class="path">Einstellungen → Spieloptionen</span>. Dort findest du jetzt den neuen Bereich <strong>Datenbanksettings</strong>.</li>
+  <li>Füge deinen API-Key in das Feld ein (<kbd>Strg</kbd> + <kbd>V</kbd>).</li>
+  <li>Wähle <strong>User</strong> oder <strong>SF</strong>. Beides funktioniert. <strong>SF</strong> zeigt mehr Informationen an – du musst dafür nicht in einer SF sein. Im Zweifel: <strong>SF</strong>.</li>
+  <li>Bestätigen bzw. speichern. Fertig – der Patient lebt.</li>
+</ol>
+
+<div class="box note">
+  <span class="label">Mehrere Welten?</span>
+  Der API-Key gilt nur für <strong>eine</strong> Welt. Spielst du auch woanders, generierst du dort auf der Userscript-Seite der jeweiligen Welt einen eigenen Key und trägst ihn in dieser Welt ein.
+</div>
+
+<h2>Es funktioniert nicht?</h2>
+<ul>
+  <li><strong>Kein Bereich „Datenbanksettings“:</strong> Ist Tampermonkey aktiv (Symbol nicht grau)? Ist das Script <em>DB-Info</em> im Tampermonkey-Menü eingeschaltet? Bei Chrome/Edge/Brave: Entwicklermodus bzw. „Nutzerscripts zulassen“ an? Danach Die Stämme mit <kbd>F5</kbd> neu laden.</li>
+  <li><strong>Script geht plötzlich nicht mehr:</strong> TW Forge veröffentlicht ab und zu eine neue Version. Dann auf der Userscript-Seite neu kopieren, im Tampermonkey-Editor alles ersetzen und speichern.</li>
+  <li><strong>Immer noch kaputt:</strong> Bei der Stammesführung melden. Aber bitte ohne deinen API-Key mitzuschicken.</li>
+</ul>
+
+<h2>Checkliste</h2>
+<ul class="check">
+  <li>☐ Tampermonkey installiert (und bei Chrome/Edge/Brave Scripts erlaubt)</li>
+  <li>☐ DB-Info-Script eingefügt und gespeichert</li>
+  <li>☐ API-Key generiert und in Die Stämme unter Datenbanksettings eingetragen</li>
+</ul>
+
+<nav class="pager">
+  <a href="01-tw-forge-registrierung.html">← Anleitung 1 – TW Forge</a>
+  <a href="03-angriffe-berichte-hochladen.html">Weiter: Anleitung 3 – Angriffe &amp; Berichte →</a>
+</nav>
+</main>
+
+<footer>ASH – Aktive Sterbehilfe · Welt 263 · Quelle: <a href="https://docs.twforge.net/de/features/userscript.html" target="_blank" rel="noopener">TW-Forge-Hilfe</a></footer>
+</body>
+</html>

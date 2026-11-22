@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASH – Anleitung 3: Angriffe &amp; Berichte hochladen</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="inner">
+  <a href="index.html"><img src="logo.png" alt="ASH Logo"></a>
+  <div>
+    <div class="kicker">Anleitung 3 von 3</div>
+    <h1>Triage: Angriffe &amp; Berichte hochladen</h1>
+    <div class="sub">Ohne Röntgenbild keine Diagnose. Ohne Berichte keine Fake-Erkennung.</div>
+  </div>
+</div></header>
+
+<main>
+<p class="lead">TW Forge kann nur so schlau sein wie die Daten, die wir ihm geben. <strong>Je mehr Berichte der Stamm hochlädt, desto besser erkennt TW Forge, welcher Angriff ein Fake und welcher eine echte Off ist.</strong> Und eingehende Angriffe, die keiner hochlädt, sieht die Führung nicht.</p>
+
+<div class="box warn">
+  <span class="label">Stationsregel</span>
+  <ul>
+    <li><strong>Angriffe:</strong> Sobald du angegriffen wirst, sofort hochladen. Bei neuen Angriffen erneut.</li>
+    <li><strong>Berichte:</strong> Regelmäßig hochladen, am besten täglich – vor allem Späh-, Angriffs- und Verteidigungsberichte.</li>
+  </ul>
+</div>
+
+<h2>Teil A – Eingehende Angriffe hochladen (Notfall-Triage)</h2>
+<p>Angriffe lädst du über eine <strong>SOS-Anfrage</strong> aus dem Spiel hoch.</p>
+<ol class="steps">
+  <li>Öffne in Die Stämme die Übersicht der <strong>eintreffenden Angriffe</strong>: Oben in der Leiste auf das Symbol für eintreffende Angriffe klicken oder <span class="path">Übersichten → Eintreffend</span>.</li>
+  <li>Markiere die Angriffe mit dem Häkchen. Am einfachsten: oben das Häkchen für <strong>alle</strong> setzen.</li>
+  <li>Klicke unten auf <span class="btn">Unterstützung anfordern</span>. Das Spiel erzeugt einen Text (die SOS-Anfrage).</li>
+  <li>Markiere den <strong>gesamten Text</strong> der SOS-Anfrage und kopiere ihn (<kbd>Strg</kbd> + <kbd>A</kbd> im Textfeld, dann <kbd>Strg</kbd> + <kbd>C</kbd>).</li>
+  <li>Öffne <a href="https://twforge.net" target="_blank" rel="noopener">twforge.net</a> → <strong>de263</strong> → <span class="path">Angriffe</span> → Tab <span class="path">Import</span>.</li>
+  <li>Füge den Text in das Feld <strong>Eingehende Angriffe</strong> ein (<kbd>Strg</kbd> + <kbd>V</kbd>) und bestätige.</li>
+  <li>Unter <strong>Import Ergebnis</strong> siehst du, wie viele Angriffe eingelesen wurden. Fertig.</li>
+</ol>
+<div class="box tip"><span class="label">Was passiert dann?</span>TW Forge bewertet jeden Angriff farbig: <strong>Grün</strong> = vermutlich Fake, <strong>Gelb</strong> = kleine bis mittlere Off, <strong>Orange</strong> = mittelgroße Off, <strong>Rot</strong> = große Off möglich. Die Bewertung ist immer der schlimmste denkbare Fall. Mit dem DB-Info-Script (<a href="02-tampermonkey-api-key.html">Anleitung 2</a>) siehst du Infos dazu auch direkt im Spiel.</div>
+
+<h2>Teil B – Berichte über TW Forge hochladen (viele auf einmal)</h2>
+<ol class="steps">
+  <li>Öffne in Die Stämme deine <span class="path">Berichte</span>.</li>
+  <li>Setze bei allen Berichten, die du hochladen willst, das Häkchen. Tipp: Oben gibt es ein Häkchen für <strong>alle auf der Seite</strong>.</li>
+  <li>Klicke unten auf <span class="btn">Veröffentlichen</span>.</li>
+  <li>Klicke danach auf <span class="btn">Weiterleiten</span>. Es erscheint ein Text mit allen Berichten.</li>
+  <li>Markiere den <strong>gesamten Text</strong> und kopiere ihn (<kbd>Strg</kbd> + <kbd>A</kbd> im Textfeld, dann <kbd>Strg</kbd> + <kbd>C</kbd>).</li>
+  <li>Öffne <a href="https://twforge.net" target="_blank" rel="noopener">twforge.net</a> → <strong>de263</strong> → <span class="path">Berichte</span> → Tab <span class="path">Import</span>.</li>
+  <li>Füge den Text in das Feld <strong>Berichte</strong> ein (<kbd>Strg</kbd> + <kbd>V</kbd>) und klicke auf <span class="btn">Importieren</span>.</li>
+  <li>Unter dem Feld steht bei jedem Bericht, ob der Import geklappt hat.</li>
+</ol>
+<div class="box tip"><span class="label">Einzelner Bericht?</span>Du kannst auch einzelne <strong>Veröffentlichungs-Links</strong> von Berichten in das Feld einfügen – auch mehrere untereinander.</div>
+
+<h2>Teil C – Berichte im Berichte-Channel posten (der schnelle Weg)</h2>
+<p>Unser Stammes-Discord hat einen <strong>Berichte-Channel</strong>. Der ist mit TW Forge verbunden: <strong>Jeder Berichte-Link, den du dort postest, landet automatisch in der Datenbank.</strong> Der Bot macht außerdem ein hübsches Bild daraus.</p>
+<ol class="steps">
+  <li>Öffne in Die Stämme den Bericht, den du teilen willst.</li>
+  <li>Klicke im Bericht auf <span class="btn">Veröffentlichen</span>. Du bekommst einen <strong>Link</strong> zum Bericht.</li>
+  <li>Kopiere den Link (<kbd>Strg</kbd> + <kbd>C</kbd>).</li>
+  <li>Poste den Link im <strong>Berichte-Channel</strong> im Stammes-Discord. Mehrere Links in einer Nachricht gehen auch.</li>
+  <li>Fertig. Bonus: Mit 👍 und 👎 unter den Bildern wird der <strong>Bericht des Tages, der Woche und des Monats</strong> gekürt. Wer schön blutet, wird berühmt.</li>
+</ol>
+<div class="box note"><span class="label">Empfehlung</span>Für einzelne spannende Berichte: Berichte-Channel. Für viele Berichte auf einmal (z.&nbsp;B. alle Späher des Tages): TW Forge, Teil B. Beides landet in derselben Datenbank.</div>
+
+<h2>Kurz &amp; schmerzlos</h2>
+<div class="box">
+  <ul>
+    <li><strong>Angriffe:</strong> Eintreffend → alle markieren → Unterstützung anfordern → Text kopieren → TW Forge → Angriffe → Import</li>
+    <li><strong>Viele Berichte:</strong> Berichte → markieren → Veröffentlichen → Weiterleiten → Text kopieren → TW Forge → Berichte → Import</li>
+    <li><strong>Einzelner Bericht:</strong> Bericht → Veröffentlichen → Link im Berichte-Channel posten</li>
+  </ul>
+</div>
+
+<nav class="pager">
+  <a href="02-tampermonkey-api-key.html">← Anleitung 2 – Tampermonkey &amp; API-Key</a>
+  <a href="index.html">Zur Rezeption →</a>
+</nav>
+</main>
+
+<footer>ASH – Aktive Sterbehilfe · Welt 263 · Quellen: <a href="https://docs.twforge.net/de/features/analyser.html" target="_blank" rel="noopener">Angriffe</a> · <a href="https://docs.twforge.net/de/features/reports.html" target="_blank" rel="noopener">Berichte</a> · <a href="https://docs.twforge.net/de/features/discordbot.html" target="_blank" rel="noopener">Discord-Bot</a></footer>
+</body>
+</html>
