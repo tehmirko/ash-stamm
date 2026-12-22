@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASH – Anleitung 5: Front-Def</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="inner">
+  <a href="index.html"><img src="logo.png" alt="ASH Logo"></a>
+  <div>
+    <div class="kicker">Anleitung 5 von 5</div>
+    <h1>Intensivstation: Front-Def</h1>
+    <div class="sub">Wer rechtzeitig stackt, muss später nicht wiederbeleben.</div>
+  </div>
+</div></header>
+
+<main>
+<p class="lead">Ein Dorf hält, wenn genug passende Def mit guter Schmiede hinter einem hohen Wall steht – im Kirchenradius und am besten nachts. Auf W263 gibt es <strong>keine Bogenschützen</strong>: Def besteht aus <strong>Speer, Schwert und SKav</strong>.</p>
+
+<div class="box warn">
+  <span class="label">Stationsregeln</span>
+  <ul>
+    <li><strong>Hochladen:</strong> Jeden Angriff sofort in TW Forge hochladen (<a href="03-angriffe-berichte-hochladen.html">Anleitung 3</a>), sonst kann dir niemand helfen.</li>
+    <li><strong>Früh fragen:</strong> Bedrohte Dörfer früh in die SD-Tabelle eintragen, nicht erst kurz vor dem Einschlag.</li>
+    <li><strong>Not-UV:</strong> Jeder hat eine Not-Urlaubsvertretung eingerichtet und in der Tabelle eingetragen.</li>
+  </ul>
+</div>
+
+<h2>Teil A – Was die Def stark macht</h2>
+<div class="box">
+  <ul>
+    <li><strong>Einheiten:</strong> Speer hält Kavallerie, Schwert hält Infanterie (Axt). SKav ist die schnellste Def (11 min/Feld) – die Feuerwehr.</li>
+    <li><strong>Wall:</strong> erhöht Grundverteidigung und Kampfkraft aller Truppen im Dorf. Front-Dörfer: Wall 20.</li>
+    <li><strong>Schmiede:</strong> Unterstützung kämpft mit der Schmiede des Dorfs, in dem sie steht. Front-Dörfer brauchen <strong>Speer 3 / Schwert 3</strong>.</li>
+    <li><strong>Kirche:</strong> Außerhalb des Radius kämpft auch die Def nur mit 50&nbsp;%.</li>
+    <li><strong>Nachtbonus:</strong> 23:00–07:00 Serverzeit zählt die Def doppelt.</li>
+  </ul>
+</div>
+
+<h2>Teil B – Angriffe lesen</h2>
+<p>Die Laufzeit verrät die langsamste Einheit im Angriff. Mit dem <strong>Tagger</strong> aus der Schnellleiste werden die Angriffe automatisch beschriftet.</p>
+<div class="box">
+  <ul>
+    <li><strong>9 min/Feld</strong> – Späher: Späh-Angriff, oft Vorbote.</li>
+    <li><strong>10 min/Feld</strong> – LKav: schnelle Off oder Farm.</li>
+    <li><strong>18 min/Feld</strong> – Axt: Infanterie-Off oder Fake.</li>
+    <li><strong>30 min/Feld</strong> – Ramme/Kata: Clean mit Wallbrecher – oder Ramm-Fake.</li>
+    <li><strong>35 min/Feld</strong> – <strong>AG</strong>: Eroberungsversuch. Höchste Priorität!</li>
+  </ul>
+</div>
+<div class="box tip"><span class="label">Fake oder echt?</span>Viele Angriffe aus vielen kleinen Dörfern in kurzer Zeit = meist Fakes. Ein echter Clean kommt aus einem großen Off-Dorf. Kommt ein AG, folgt fast immer ein Clean direkt davor. TW Forge bewertet jeden hochgeladenen Angriff farbig.</div>
+
+<h2>Teil C – Richtig reagieren</h2>
+<ol class="steps">
+  <li><strong>Taggen und hochladen.</strong> Alle Angriffe beschriften und in TW Forge laden.</li>
+  <li><strong>AG dabei?</strong> Dann zuerst prüfen, ob ein <strong>Snipe</strong> geht: Du bist online und der Zug kommt aus einem Dorf. Dann Def millisekundengenau zwischen Clean und AGs setzen (Snipe-Skript). Niemals einem Vertreter überlassen.</li>
+  <li><strong>Kein Snipe möglich?</strong> Dann <strong>stacken</strong>: bis zu 4 volle Def-Dörfer in das Ziel, Wall 20, gute Schmiede.</li>
+  <li><strong>Kein AG, aber echte Off?</strong> Def anfragen (SD-Tabelle, Discord), eigene Off aus dem Dorf ausweichen lassen.</li>
+  <li><strong>Fake?</strong> Nicht überreagieren. Kleine Def reicht.</li>
+</ol>
+<div class="box note"><span class="label">Viele Ziele gleichzeitig</span>Zuerst Dörfer mit AGs schützen, dann Dörfer mit Wall 20 und voller Schmiede. Später landende AGs zuletzt – dieselbe Def kann mehrere Dörfer nacheinander decken.</div>
+
+<h2>Teil D – Def schicken mit dem Standdeff Organizer</h2>
+<ol class="steps">
+  <li>Script einmalig in Tampermonkey einrichten (Loader im Forumsthread „FRONT (DEFF) Dörfer“).</li>
+  <li>Truppenvorlagen anlegen, z.&nbsp;B. <strong>SD Paket 100</strong> (100 Speer, 100 Schwert, 5 Späher).</li>
+  <li>Im Versammlungsplatz unter <span class="path">Truppen anfordern</span> die Ziele aus der SD-Tabelle eintragen und Pakete per Massen-UT verschicken.</li>
+  <li>Nach der Gefahr nicht gebrauchte Def <strong>zurückziehen</strong>, damit sie woanders hilft.</li>
+</ol>
+
+<h2>Teil E – Def aufbauen</h2>
+<div class="box">
+  <ul>
+    <li><strong>Hinterland-Def (Flex):</strong> viel Speer, etwas Schwert, SKav als schnelle Feuerwehr. SKav braucht Stall 10 und Schmiede 15.</li>
+    <li><strong>Stand-Def:</strong> Speer und Schwert etwa gleich viel, dazu einige SKav.</li>
+    <li><strong>Speer und Schwert laufen langsam</strong> (18 bzw. 22 min/Feld): vorab stacken, nicht erst schicken, wenn der AG schon unterwegs ist.</li>
+    <li>Kaserne und Stall nie leer laufen lassen, Wall 20, Schmiede für Speer 3 / Schwert 3 / SKav 3, dann Bauernhof 30.</li>
+  </ul>
+</div>
+
+<h2>Kurz &amp; schmerzlos – Checkliste bei Angriffen</h2>
+<div class="box">
+  <ul class="check" style="list-style:none;padding-left:4px">
+    <li>☐ Alle Angriffe getaggt und in TW Forge hochgeladen</li>
+    <li>☐ Echte Angriffe von Fakes getrennt – AG dabei?</li>
+    <li>☐ Ankunft im Nachtbonus? Dann reicht oft weniger Def</li>
+    <li>☐ Zieldorf im Kirchenradius und mit Speer 3 / Schwert 3?</li>
+    <li>☐ Def gestackt oder angefragt (SD-Tabelle, Discord)</li>
+    <li>☐ Snipe vorbereitet, falls ein AG-Zug kommt</li>
+    <li>☐ Eigene Off ausgewichen, Rohstoffe verbaut</li>
+    <li>☐ Not-UV informiert, wenn du offline gehst</li>
+  </ul>
+</div>
+
+<nav class="pager">
+  <a href="04-off-spielen.html">← Anleitung 4 – Off &amp; Front spielen</a>
+  <a href="index.html">Zur Rezeption →</a>
+</nav>
+</main>
+
+<footer>ASH – Aktive Sterbehilfe · Welt 263 · Quellen: <a href="https://support.innogames.com/kb/TribalWars/en_DK/5342" target="_blank" rel="noopener">Wall</a> · <a href="https://support.innogames.com/kb/TribalWars/en_DK/4433" target="_blank" rel="noopener">Einheitentypen</a> · <a href="https://tribalguide.blogspot.com/2017/01/defense-guide.html" target="_blank" rel="noopener">Defense Guide</a> · <a href="https://tw-pocket-bible.pages.dev/" target="_blank" rel="noopener">TW Pocket Bible</a></footer>
+</body>
+</html>

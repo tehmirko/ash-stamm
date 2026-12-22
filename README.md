@@ -14,3 +14,5 @@ Anleitungen und Dokumente für den Stamm, veröffentlicht über GitHub Pages.
 - `01-tw-forge-registrierung.html` – TW-Forge-Konto, Welt verknüpfen, Stamm per Einladungslink beitreten
 - `02-tampermonkey-api-key.html` – Tampermonkey, DB-Info-Userscript, API-Key
 - `03-angriffe-berichte-hochladen.html` – Angriffe und Berichte hochladen (TW Forge und Berichte-Channel)
+- `04-off-spielen.html` – Off & Front spielen (Modifikatoren, Voll-Off, Eroberung, Front-Zonen, Checkliste)
+- `05-front-def.html` – Front-Def (Angriffe lesen, Snipe/Stack, Standdeff Organizer, Def-Aufbau)
