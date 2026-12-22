@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASH – Anleitung 6: Bau- &amp; Rekrutierungsvorlagen</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .tpl { background: var(--panel2); border-radius: 10px; padding: 12px 16px; margin: 12px 0; }
+  .tpl h4 { margin: 0 0 6px; color: var(--gold); }
+  .tpl p { margin: 4px 0 8px; color: var(--muted); font-size: .95rem; }
+  .tpl textarea { width: 100%; height: 64px; background: #111; color: var(--text); border: 1px solid #45454b; border-radius: 6px; font-family: Consolas, monospace; font-size: .78rem; padding: 6px; resize: vertical; }
+  .copy { margin-top: 6px; cursor: pointer; background: var(--red-dark); border: 1px solid var(--red); color: #fff; border-radius: 6px; padding: 4px 12px; font-weight: 600; }
+  .copy.ok { background: #1f5a28; border-color: var(--green); }
+  table.units { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .92rem; }
+  table.units th, table.units td { border-bottom: 1px solid #2c2c30; padding: 6px 8px; text-align: right; }
+  table.units th:first-child, table.units td:first-child, table.units td:last-child, table.units th:last-child { text-align: left; }
+  table.units th { color: var(--gold); font-weight: 700; }
+  .scroll { overflow-x: auto; }
+  table.units.text th, table.units.text td { text-align: left; }
+</style>
+</head>
+<body>
+<header class="top"><div class="inner">
+  <a href="index.html"><img src="logo.png" alt="ASH Logo"></a>
+  <div>
+    <div class="kicker">Anleitung 6 von 6</div>
+    <h1>Apotheke: Bau- &amp; Rekrutierungsvorlagen</h1>
+    <div class="sub">Die richtige Dosis für jedes Dorf. Einmal einstellen, der Account-Manager verabreicht.</div>
+  </div>
+</div></header>
+
+<main>
+<p class="lead">Mit dem <strong>Account-Manager</strong> baut und rekrutiert jedes Dorf automatisch nach Vorlage. Du legst nur fest, welche <strong>Rolle</strong> ein Dorf hat – Off, Front Off oder Def – und gibst ihm die passenden Vorlagen für Bau, Forschung und Truppen.</p>
+
+<div class="box warn">
+  <span class="label">Vor der Behandlung</span>
+  <ul>
+    <li>Der Account-Manager braucht <strong>Premium</strong> (oder ist ab einer bestimmten Dorfzahl gratis).</li>
+    <li>Vorlagen fallen manchmal heraus (Status <strong>„Unverwaltet“</strong>). Ab und zu im Account-Manager nachsehen und neu zuweisen.</li>
+    <li>Nicht „zu extrem“ nachrekrutieren: lieber kleine Aufträge (max. 200 pro Gebäude), damit die Rohstoffe auch für den Ausbau reichen.</li>
+  </ul>
+</div>
+
+<h2>Teil A – Welche Rolle bekommt welches Dorf?</h2>
+<div class="scroll">
+<table class="units text">
+  <tr><th>Rolle</th><th>Wo</th><th>Bauvorlage</th><th>Forschung</th><th>Truppenvorlage</th></tr>
+  <tr><td><strong>Front Off</strong></td><td>0–10 Felder zum Feind</td><td>RESSI RUSH (neu) / BH + Speicher (mittel)</td><td>Front</td><td>Front Off</td></tr>
+  <tr><td><strong>Off</strong></td><td>Hinterland, große Dörfer</td><td>BH + Speicher, dann Up</td><td>Off</td><td>Off / Axt OFF / Wallbreaker OFF</td></tr>
+  <tr><td><strong>Def / Flex</strong></td><td>Hinterland</td><td>BH + Speicher (Stall früh) oder Up</td><td>Deff</td><td>Flex / Deff</td></tr>
+  <tr><td><strong>Kirchendorf</strong></td><td>Mitte einer Lücke im Kirchenradius</td><td>Up - Kirche</td><td>je nach Rolle</td><td>je nach Rolle</td></tr>
+  <tr><td><strong>Neues Dorf</strong></td><td>frisch erobert</td><td>RESSI RUSH</td><td>je nach Rolle</td><td>je nach Rolle</td></tr>
+</table>
+</div>
+<div class="box tip"><span class="label">Tipp</span>Lege dir im Spiel Dorfgruppen an (z.&nbsp;B. <strong>Off</strong>, <strong>Front Off</strong>, <strong>Def</strong>, <strong>AG</strong>). Dann kannst du im Account-Manager nach Gruppe filtern und eine Vorlage für alle Dörfer einer Gruppe auf einmal setzen.</div>
+
+<h2>Teil B – Bauvorlagen importieren</h2>
+<ol class="steps">
+  <li>Öffne <span class="path">Account-Manager → Konstruktion → Vorlagen verwalten</span>.</li>
+  <li>Klicke auf <span class="btn">Vorlage importieren</span>.</li>
+  <li>Kopiere unten den Code einer Vorlage (Knopf <span class="btn">Kopieren</span>) und füge ihn ins Feld ein. Klicke auf <span class="btn">Import</span>.</li>
+  <li>Die Vorlage öffnet sich. Ganz unten auf <span class="btn">Speichern</span> klicken – erst dann ist der Import fertig.</li>
+  <li>Wiederhole das für jede Vorlage.</li>
+</ol>
+
+<div class="tpl">
+  <h4>RESSI RUSH</h4>
+  <p>Für neue und kleine Dörfer: zuerst Rohstoffminen hoch, dann der Rest bis zum Vollausbau.</p>
+  <textarea readonly id="t1">QAEJAQ8BAAEAAQABAAEAAQ8BDwEQAgwBDQEOAQwBDQEMAQ0BDgEMAQ0BDgEMAQ0BDgENAQwBDgEMAQ0BDAENAQ4BDAENAQwBDQEABQ8FEAIBBQwBDQEQAg4BDAENAQ4BDQEMAQ4BDQENARACDAEOAQ0BEAIMAQ4BDQEAAgACDAEOAQ0BAAIMAQ4BDAENAQ8CEAIAAg4BDQEQAgACEAIMARACDgENARACAAEAAQ8CAQUSBQ8CCAUPAggFAgMLBRAFDQEMAQ4BDAENAQ4BDAENAQ4BDgEMAQ0BDgEMAQ0BDgELBQwBDQEOAQwBDQEPAg4BDAENAQ4BCwUPAQ8BDwEPAQ0BDAEMAQ4BDgEMAQ4BDgEOAQ8CDgESBQsFDwIPAg8CAQUBBRIFEgUCBQICAgUDBQgFEAEIBRACEAIDBQcBAQUCBQ8A9ICAgFJFU1NJIFJVU0j0gICANA==</textarea>
+  <button class="copy" data-t="t1">Kopieren</button>
+</div>
+<div class="tpl">
+  <h4>BH + Speicher</h4>
+  <p>Für mittlere Dörfer, die am Bauernhof hängen: Bauernhof und Speicher zuerst, Stall 10 und Schmiede 15 früh (wichtig für SKav).</p>
+  <textarea readonly id="t2">2AAAChAKDQQMBA4EAQULBRAFCwUIBQIFCwUQBQIFCAUDAggFDAQNBA4EEAUMAQ0BDgEMAQ4BDQELBQ4BDAENAQwBDgENAQwBDgENAQwBDgENAQwBDQEOAQAJDAENAQ4BDAENAQ4BDAENAQ4BDAENAQ4BAAEMAQ0BDgEMAQ0BDgEMAQ0BDgESCgsCEAIMAQ0BDgEMAQ0BDgEQAw8eDAENAQ4BDAENAQ4BEgoNAQwBDgENAQwBDgENAQwBDgENAQwBDgEBAwIDAQMCAwEDAgEBAwIBAQMCAQEFAgEUAPSAgIBCSCArIFNwZWljaGVy9ICAgDQ=</textarea>
+  <button class="copy" data-t="t2">Kopieren</button>
+</div>
+<div class="tpl">
+  <h4>Up - Kirche</h4>
+  <p>Vollausbau mit Kirche – für Dörfer, die eine Kirche für ihre Umgebung bauen sollen.</p>
+  <textarea readonly id="t3">8AAAAQkBDAINAg4CDwIQAgwCDQIOAgwCDQIOAg8CEAIAAgACAAMMAg0CDgIPAhACAQMKAQwCDQIOAggBDAINAg4CDwIQAgsFAAIMAg0CDgIPAhACEAMAAgEDDAINAg4CDwIPAhADDAINAg4CDwIAAwgEAgMBAwsFDAINAg4CDwIQAwICAAMBAxACAgUPAggFAwUSBQwCDQIOAhADDwIMAg0CDgIPAhIFAQMCBQwBDQEOAQ8CEAMLBQwBDQEOARADAAIPAhIFCAoHAQwBDQEOAQsFDAENAQ4BDwIMAQ0BDgECBQEFDAENAQ4BAQUSBQQDEQYFAQT0gICAVXAgLSBLaXJjaGX0gICANA==</textarea>
+  <button class="copy" data-t="t3">Kopieren</button>
+</div>
+<div class="tpl">
+  <h4>Up - Ohne Kirche</h4>
+  <p>Vollausbau ohne Kirche – für alle Dörfer, die schon im Kirchenradius liegen.</p>
+  <textarea readonly id="t4">7gAAAQkBDAINAg4CDwIQAgwCDQIOAgwCDQIOAg8CEAIAAgACAAMMAg0CDgIPAhACAQMKAQwCDQIOAggBDAINAg4CDwIQAgsFAAIMAg0CDgIPAhACEAMAAgEDDAINAg4CDwIPAhADDAINAg4CDwIAAwgEAgMBAwsFDAINAg4CDwIQAwICAAMBAxACAgUPAggFAwUSBQwCDQIOAhADDwIMAg0CDgIPAhIFAQMCBQwBDQEOAQ8CEAMLBQwBDQEOARADAAIPAhIFCAoHAQwBDQEOAQsFDAENAQ4BDwIMAQ0BDgECBQEFDAENAQ4BAQUSBREKBQH0gICAVXAgLSBPaG5lIEtpcmNoZfSAgIA0</textarea>
+  <button class="copy" data-t="t4">Kopieren</button>
+</div>
+
+<h2>Teil C – Rekrutierungsvorlagen anlegen</h2>
+<p>Truppenvorlagen kann man nicht importieren – sie werden einmal von Hand angelegt. Das dauert pro Vorlage eine Minute.</p>
+<ol class="steps">
+  <li>Öffne <span class="path">Account-Manager → Truppen → Vorlagen verwalten</span>.</li>
+  <li>Trage die Zahlen aus der Tabelle unten ein, Puffer auf <strong>0</strong> lassen.</li>
+  <li>Gib den Namen ein (z.&nbsp;B. <strong>Front Off</strong>) und klicke auf <span class="btn">Erstellen</span>.</li>
+</ol>
+<div class="scroll">
+<table class="units">
+  <tr><th>Vorlage</th><th>Speer</th><th>Schwert</th><th>Axt</th><th>Späher</th><th>LKav</th><th>SKav</th><th>Ramme</th><th>Kata</th><th>Wofür</th></tr>
+  <tr><td><strong>Off</strong></td><td>0</td><td>5</td><td>6.500</td><td>50</td><td>3.200</td><td>0</td><td>300</td><td>200</td><td>Voll-Off im Hinterland</td></tr>
+  <tr><td><strong>Front Off</strong></td><td>200</td><td>200</td><td>6.500</td><td>50</td><td>0</td><td>2.200</td><td>200</td><td>100</td><td>Off an der Front, SKav kann auch deffen</td></tr>
+  <tr><td><strong>Axt OFF</strong></td><td>0</td><td>0</td><td>10.000</td><td>50</td><td>2.600</td><td>0</td><td>200</td><td>50</td><td>Maximaler Angriff gegen Schwert-Def</td></tr>
+  <tr><td><strong>Wallbreaker OFF</strong></td><td>0</td><td>0</td><td>6.200</td><td>50</td><td>2.800</td><td>0</td><td>800</td><td>100</td><td>Wall in einem Schlag auf 0</td></tr>
+  <tr><td><strong>Flex</strong></td><td>10.000</td><td>1.000</td><td>0</td><td>200</td><td>0</td><td>1.600</td><td>0</td><td>200</td><td>Hinterland-Def, SKav als Feuerwehr</td></tr>
+  <tr><td><strong>Deff</strong></td><td>8.000</td><td>8.000</td><td>0</td><td>200</td><td>0</td><td>800</td><td>0</td><td>200</td><td>Stand-Def gegen Axt und LKav</td></tr>
+</table>
+</div>
+<div class="box note"><span class="label">Hinweis</span>Die Zahlen sind das <strong>Endziel</strong> für ein ausgebautes Dorf (Bauernhof 30). Kleine Dörfer erreichen sie erst später – der Account-Manager rekrutiert einfach so lange nach, wie Platz und Rohstoffe da sind.</div>
+
+<h2>Teil D – Forschung</h2>
+<p>W263 hat das <strong>3-Stufen-System</strong> mit maximal 15 Forschungen pro Dorf. Wichtig: <strong>Unterstützung kämpft mit der Schmiede des Dorfs, in dem sie steht.</strong></p>
+<div class="box">
+  <ul>
+    <li><strong>Forschung Off</strong> (Off im Hinterland): Axt 3, LKav 3, Ramme 3, Späher 2, Kata 2, Speer 1, Schwert 1.</li>
+    <li><strong>Forschung Front</strong> (Front Off): erst Axt, Späher, LKav, Ramme – dann <strong>Speer 3 / Schwert 3</strong>, damit fremde Def im Dorf voll kämpft.</li>
+    <li><strong>Forschung Deff</strong> (Def/Flex): Speer 3, Schwert 3, Späher 3, SKav 3, Kata 3.</li>
+  </ul>
+</div>
+
+<h2>Teil E – Vorlagen den Dörfern zuweisen</h2>
+<ol class="steps">
+  <li>Öffne <span class="path">Account-Manager → Konstruktion</span> (bzw. <span class="path">Forschung</span> oder <span class="path">Truppen</span>).</li>
+  <li>Oben die Dorfgruppe wählen, z.&nbsp;B. <strong>Front Off</strong>, oder einzelne Dörfer anhaken.</li>
+  <li>Bei <span class="path">Vorlage anwenden</span> die passende Vorlage wählen und <span class="btn">Bestätigen</span> klicken. Bei Truppen: Vorlage über <span class="path">Aus Vorlage kopieren</span> wählen, Puffer setzen (z.&nbsp;B. 500–1.000) und <span class="btn">Speichern</span>.</li>
+  <li>Kontrollieren: In der Liste muss bei jedem Dorf die Vorlage stehen und der Status <strong>Aktiv</strong> sein.</li>
+</ol>
+
+<h2>Kurz &amp; schmerzlos</h2>
+<div class="box">
+  <ul>
+    <li><strong>Neues Dorf:</strong> RESSI RUSH + Forschung nach Rolle + Truppenvorlage nach Rolle</li>
+    <li><strong>Front Off:</strong> RESSI RUSH / BH + Speicher · Forschung Front · Front Off</li>
+    <li><strong>Hinterland-Def:</strong> BH + Speicher · Forschung Deff · Flex</li>
+    <li><strong>Kirche fehlt:</strong> ein zentrales Dorf auf Up - Kirche</li>
+    <li><strong>Einmal pro Woche:</strong> im Account-Manager nach „Unverwaltet“ suchen</li>
+  </ul>
+</div>
+
+<nav class="pager">
+  <a href="05-front-def.html">← Anleitung 5 – Front-Def</a>
+  <a href="index.html">Zur Rezeption →</a>
+</nav>
+</main>
+
+<footer>ASH – Aktive Sterbehilfe · Welt 263 · Vorlagen-Stand: Dezember 2026</footer>
+<script>
+document.querySelectorAll('.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = document.getElementById(b.dataset.t);
+    t.select();
+    var done = function () { b.textContent = 'Kopiert ✓'; b.classList.add('ok'); setTimeout(function () { b.textContent = 'Kopieren'; b.classList.remove('ok'); }, 2000); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(t.value).then(done, function () { document.execCommand('copy'); done(); }); }
+    else { document.execCommand('copy'); done(); }
+  });
+});
+</script>
+</body>
+</html>

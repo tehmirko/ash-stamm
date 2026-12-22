@@ -16,3 +16,4 @@ Anleitungen und Dokumente für den Stamm, veröffentlicht über GitHub Pages.
 - `03-angriffe-berichte-hochladen.html` – Angriffe und Berichte hochladen (TW Forge und Berichte-Channel)
 - `04-off-spielen.html` – Off & Front spielen (Modifikatoren, Voll-Off, Eroberung, Front-Zonen, Checkliste)
 - `05-front-def.html` – Front-Def (Angriffe lesen, Snipe/Stack, Standdeff Organizer, Def-Aufbau)
+- `06-vorlagen.html` – Bau-, Forschungs- und Rekrutierungsvorlagen (Import-Codes, Truppenzahlen, Rollen)
